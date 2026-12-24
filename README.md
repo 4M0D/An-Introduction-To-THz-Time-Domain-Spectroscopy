@@ -7,4 +7,4 @@ Link to pdf: [An_Intro_To_THz-TDS.pdf](An_Intro_To_THz-TDS.pdf)
 The file `n_and_k_extractor.py` is the final script used to extract and plot the optical constants ($n$ and $\kappa$). It is preconfigured to run on the artificially generated dataset consisting of `synthetic_sam.csv` (sample pulse) and `synthetic_ref.csv` (reference pulse). To use it with other datasets, simply update the input filenames, sample thickness (`L`), and the high-SNR frequency region of interest.
 
 ## Acknowledgements
-I am grateful to **Prof. Shriganesh Prabhu** and his research group (TIFR Mumbai) for their informal mentorship, guidance on the fundamentals of THz-TDS, and feedback throughout this reading and coding project.
+I am grateful to **Prof. Shriganesh Prabhu** and his research group (TIFR Mumbai) for their informal mentorship, guidance on the fundamentals of THz-TDS, providing real experimental data, and feedback throughout this reading and coding project.
