@@ -1,6 +1,6 @@
 # An Introduction To Terahertz Time Domain Spectroscopy
 
-In this document, we explore the setup and physical principles behind Terahertz time-domain spectroscopy. We then discuss the methods outlined in the 1996 paper *`A Reliable Method for Extraction of Material Parameters in Terahertz Time-Domain'* where Duvillaret, Garet and Coutaz proposed a Newton-Raphson like algorithm to find the refractive index (n) and optical extinction coefficient ($\kappa$) and implement it in Python.
+In this document, we explore the setup and physical principles behind Terahertz time-domain spectroscopy. We then discuss the methods outlined in the 1996 paper *A Reliable Method for Extraction of Material Parameters in Terahertz Time-Domain Spectroscopy* where Duvillaret, Garet and Coutaz proposed a Newton-Raphson like algorithm to find the refractive index (n) and optical extinction coefficient ($\kappa$) and implement it in Python.
 
 Link to pdf: [An_Intro_To_THz-TDS.pdf](An_Intro_To_THz-TDS.pdf)
 
